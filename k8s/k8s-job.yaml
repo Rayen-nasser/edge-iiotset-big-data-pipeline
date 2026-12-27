@@ -1,0 +1,41 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: edge-iiotset-spark-job
+spec:
+  template:
+    spec:
+      containers:
+      - name: spark-processor
+        image: edge-iiotset-spark:latest
+        imagePullPolicy: Never
+        command: ["python", "src/cleaning.py"]
+        volumeMounts:
+        - name: dataset
+          mountPath: /app/dataset
+          readOnly: true
+        - name: output
+          mountPath: /app/output
+        env:
+        - name: DATA_PATH
+          value: /app/dataset/train.csv
+        - name: SPARK_DRIVER_MEMORY
+          value: 3g
+        resources:
+          limits:
+            cpu: "4"
+            memory: "5Gi"
+          requests:
+            cpu: "2"
+            memory: "3Gi"
+      volumes:
+      - name: dataset
+        hostPath:
+          path: /dataset
+          type: Directory
+      - name: output
+        hostPath:
+          path: /output
+          type: DirectoryOrCreate
+      restartPolicy: Never
+  backoffLimit: 2
