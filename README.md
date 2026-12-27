@@ -191,7 +191,7 @@ This project is licensed under the **MIT License** – feel free to use, modify,
 
 ## Contact
 
-For questions or collaboration, please open an issue or reach out via email at **rayen@example.com**.
+For questions or collaboration, please open an issue or reach out via email at **rayen.nasser.dev@gmail.com**.
 
 --- 
 
