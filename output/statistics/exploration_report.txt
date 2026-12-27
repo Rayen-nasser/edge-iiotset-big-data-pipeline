@@ -1,0 +1,28 @@
+Edge-IIoTset Dataset Exploration Report
+========================================
+File: dataset/train.csv
+Total Rows: 1,527,736
+Total Columns: 97
+
+Attack Type Distribution:
+Attack_type
+Normal                   1091025
+DDoS_UDP                   97272
+DDoS_ICMP                  54359
+SQL_injection              40764
+Vulnerability_scanner      40154
+DDoS_TCP                   40085
+Password                   39942
+DDoS_HTTP                  38825
+Uploading                  29482
+Backdoor                   19187
+Port_Scanning              15961
+XSS                        12024
+Ransomware                  7697
+Fingerprinting               672
+MITM                         287
+
+Attack Label Distribution:
+Attack_label
+0    1091025
+1     436711

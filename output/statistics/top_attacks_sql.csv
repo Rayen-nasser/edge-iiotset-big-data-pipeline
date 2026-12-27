@@ -1,0 +1,11 @@
+Attack_type,count
+Normal,1091025
+DDoS_UDP,97272
+DDoS_ICMP,54359
+SQL_injection,40764
+Vulnerability_scanner,40154
+DDoS_TCP,40085
+Password,39942
+DDoS_HTTP,38825
+Uploading,29482
+Backdoor,19187
