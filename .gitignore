@@ -1,0 +1,9 @@
+# Ignore large dataset, compiled caches, and large output artifacts
+dataset/
+output/
+src/__pycache__/
+.venv/
+.idea/
+.vscode/
+*.pyc
+*.log
